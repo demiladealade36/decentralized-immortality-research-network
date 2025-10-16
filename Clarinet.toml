@@ -1,0 +1,28 @@
+[project]
+name = 'decentralized-immortality-research-network'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.aging-reversal-coordinator]
+path = 'contracts/aging-reversal-coordinator.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.immortality-ethics-monitor]
+path = 'contracts/immortality-ethics-monitor.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
